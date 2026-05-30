@@ -1,0 +1,102 @@
+{"ts": 1780142942.450976, "step": 0, "meta": true, "problem": "p1", "condition": "qc", "seed": 1, "budget": 100}
+{"ts": 1780142942.451343, "step": 1, "wasted": false, "input": [8, -8, -2, -7], "output": [8, -8, -2, -7], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451384, "step": 2, "wasted": false, "input": [4, 5, 10, 2, -4, -7, 5, -10, 2, 3, 9, -10, 4, -2, -3], "output": [4, 5, 10, 2, -4, -7, 5, -10, 2, 3, 9, -10, 4, -2, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514017, "step": 3, "wasted": false, "input": [0, -10, -10], "output": [0, -10, -10], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514117, "step": 4, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.45142, "step": 5, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514322, "step": 6, "wasted": false, "input": [-4, 3, -10, 6, -3, 4, 5, 7, -3, 1, -3, -3], "output": [-4, 3, -10, 6, -3, 4, 5, 7, -3, 1, -3, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514468, "step": 7, "wasted": false, "input": [-1, -10, 3, 7, 10, -7, -5, 10, -1, -7, 0, 6, 3, 6], "output": [-1, -10, 3, 7, 10, -7, -5, 10, -1, -7, 0, 6, 3, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514585, "step": 8, "wasted": false, "input": [-1, -1, 8, 5, 6, 2], "output": [-1, -1, 8, 5, 6, 2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514673, "step": 9, "wasted": false, "input": [5], "output": [5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514773, "step": 10, "wasted": false, "input": [2, 3, -5, 1, 7, 1, -8], "output": [2, 3, -5, 1, 7, 1, -8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4514902, "step": 11, "wasted": false, "input": [6, -7, -5, 6, 2, 1, 5, -10, 5, -9, -1, 9, 8, 8], "output": [6, -7, -5, 6, 2, 1, 5, -10, 5, -9, -1, 9, 8, 8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4515035, "step": 12, "wasted": false, "input": [10, -5, -5, 6, -3, -10, -4, 7, 7, -3, 2, 6], "output": [10, -5, -5, 6, -3, -10, -4, 7, 7, -3, 2, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4515166, "step": 13, "wasted": false, "input": [8, 1, 4, -2, 7, 9, -10, 2, 6, -6, 6], "output": [8, 1, 4, -2, 7, 9, -10, 2, 6, -6, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451527, "step": 14, "wasted": false, "input": [3, -9, 5, 1, 8, 7], "output": [3, -9, 5, 1, 8, 7], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451537, "step": 15, "wasted": false, "input": [6, 3, 5, 1, 3, 1], "output": [6, 3, 5, 1, 3, 1], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451544, "step": 16, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4515543, "step": 17, "wasted": false, "input": [4, 9, -10, -3, 10, -5, 7, 8, -5, -8], "output": [4, 9, -10, -3, 10, -5, 7, 8, -5, -8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4515662, "step": 18, "wasted": false, "input": [-9, -8, -8, -10, 4, -10, -2, -3], "output": [-9, -8, -8, -10, 4, -10, -2, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4515772, "step": 19, "wasted": false, "input": [-7, 9, -5, 1, -1, -8, -5, -5], "output": [-7, 9, -5, 1, -1, -8, -5, -5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4515874, "step": 20, "wasted": false, "input": [6, -5, -2, 10, -1, 4, 0, 5], "output": [6, -5, -2, 10, -1, 4, 0, 5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516003, "step": 21, "wasted": false, "input": [-7, -10, -1, 2, 0, 3, -4, -2, -7, -2, 6, -4, 9, 3, -10], "output": [-7, -10, -1, 2, 0, 3, -4, -2, -7, -2, 6, -4, 9, 3, -10], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516118, "step": 22, "wasted": false, "input": [-10, 2, -6, -9, -5, 4, 6], "output": [-10, 2, -6, -9, -5, 4, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516244, "step": 23, "wasted": false, "input": [7, -3, 10, 6, 4, -3, 6, 10, -10, 2, 8, 0, 10], "output": [7, -3, 10, 6, 4, -3, 6, 10, -10, 2, 8, 0, 10], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516373, "step": 24, "wasted": false, "input": [-9, -1, -6, -4, -9, -1, -8, -8, -1, -1, -5, 3, 8], "output": [-9, -1, -6, -4, -9, -1, -8, -8, -1, -1, -5, 3, 8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451649, "step": 25, "wasted": false, "input": [-6, -10, 7, -9, 8, -4, 8, 4], "output": [-6, -10, 7, -9, 8, -4, 8, 4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516642, "step": 26, "wasted": false, "input": [9, 6, -9, 2, -4], "output": [9, 6, -9, 2, -4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516754, "step": 27, "wasted": false, "input": [-7, -4, 8, 3, 8, -4, 5, -7, 2, -1, 6], "output": [-7, -4, 8, 3, 8, -4, 5, -7, 2, -1, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451689, "step": 28, "wasted": false, "input": [-10, 0, 9, 2, -1, -10, -5, -4, 0, 8, -6, 0, 3, -4, -2], "output": [-10, 0, 9, 2, -1, -10, -5, -4, 0, 8, -6, 0, 3, -4, -2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4516985, "step": 29, "wasted": false, "input": [2, 7, 1], "output": [2, 7, 1], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517107, "step": 30, "wasted": false, "input": [7, -3, -8, -9, -8, -6, -5, -5, 7, -4, -2, 0, 9, 6, -2], "output": [7, -3, -8, -9, -8, -6, -5, -5, 7, -4, -2, 0, 9, 6, -2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517236, "step": 31, "wasted": false, "input": [0, 0, -7, -1, -3, 9, 5, -6, 8, 7, -7], "output": [0, 0, -7, -1, -3, 9, 5, -6, 8, 7, -7], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517353, "step": 32, "wasted": false, "input": [-9, 3, -8, 2, -6, -6, 0, -7, 9, 8], "output": [-9, 3, -8, 2, -6, -6, 0, -7, 9, 8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517474, "step": 33, "wasted": false, "input": [-8, 8, 7, -3, 8, -8, -2, 1, -1, 8, 7, -7], "output": [-8, 8, 7, -3, 8, -8, -2, 1, -1, 8, 7, -7], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517612, "step": 34, "wasted": false, "input": [-2, -7, -9, -1, -10, 9, -10, -8, 3, -7, -9, -4, -3, 8], "output": [-2, -7, -9, -1, -10, 9, -10, -8, 3, -7, -9, -4, -3, 8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517741, "step": 35, "wasted": false, "input": [-5, -7, 4, -5, -3, -5, -7, 3, 2, 7, -1, 7, -2], "output": [-5, -7, 4, -5, -3, -5, -7, 3, 2, 7, -1, 7, -2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517884, "step": 36, "wasted": false, "input": [0, -7, -4, 10, 0, -9, -10, -10, -1, 9, 0, 4, 2, 0, 2], "output": [0, -7, -4, 10, 0, -9, -10, -10, -1, 9, 0, 4, 2, 0, 2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4517972, "step": 37, "wasted": false, "input": [-8, 0], "output": [-8, 0], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518085, "step": 38, "wasted": false, "input": [-7, -2, -4, 9, 7, 5, 1, -2, -5, 7, -4, -1, -4, -3], "output": [-7, -2, -4, 9, 7, 5, 1, -2, -5, 7, -4, -1, -4, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518206, "step": 39, "wasted": false, "input": [-8, -2, -8, 4, -8, 10, 8, 10, 0, -3, 2], "output": [-8, -2, -8, 4, -8, 10, 8, 10, 0, -3, 2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518335, "step": 40, "wasted": false, "input": [-9, 0, -5, 0, 8, -1, -3, 0, -7], "output": [-9, 0, -5, 0, 8, -1, -3, 0, -7], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451842, "step": 41, "wasted": false, "input": [-3, -3], "output": [-3, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518487, "step": 42, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518576, "step": 43, "wasted": false, "input": [2, -8, -2, 7, -8, -8, -10], "output": [2, -8, -2, 7, -8, -8, -10], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518647, "step": 44, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518743, "step": 45, "wasted": false, "input": [1, 5, 5, -6, -7, 6, 0, -8, 6], "output": [1, 5, 5, -6, -7, 6, 0, -8, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518836, "step": 46, "wasted": false, "input": [-5, -6, -6, 0, -1], "output": [-5, -6, -6, 0, -1], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4518917, "step": 47, "wasted": false, "input": [6, 9, -1], "output": [6, 9, -1], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519, "step": 48, "wasted": false, "input": [-4, -6, 7, -9], "output": [-4, -6, 7, -9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519107, "step": 49, "wasted": false, "input": [9, 7, -4, -5, -1, 3, 7, -5, -9, -3], "output": [9, 7, -4, -5, -1, 3, 7, -5, -9, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519231, "step": 50, "wasted": false, "input": [-8, 4, 3, 7, -2, 7, 4, 7], "output": [-8, 4, 3, 7, -2, 7, 4, 7], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519358, "step": 51, "wasted": false, "input": [-10, 2, 0, -5, -2, 5, -10, 10, 3, 8, -10, -9, 1, 8], "output": [-10, 2, 0, -5, -2, 5, -10, 10, 3, 8, -10, -9, 1, 8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451945, "step": 52, "wasted": false, "input": [8, -6, -6, -2], "output": [8, -6, -6, -2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519541, "step": 53, "wasted": false, "input": [2, 8, 2, -5, 9, -8, -3, 5], "output": [2, 8, 2, -5, 9, -8, -3, 5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519613, "step": 54, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451969, "step": 55, "wasted": false, "input": [6, 0, 6, 10, 4], "output": [6, 0, 6, 10, 4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519787, "step": 56, "wasted": false, "input": [-3, 0, 5, 5, -3, 3, 0], "output": [-3, 0, 5, 5, -3, 3, 0], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.451989, "step": 57, "wasted": false, "input": [10, -3, -9, -8, 6, 10, 1, -5], "output": [10, -3, -9, -8, 6, 10, 1, -5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4519987, "step": 58, "wasted": false, "input": [-1, -1, -1, 7, 1, -5], "output": [-1, -1, -1, 7, 1, -5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452011, "step": 59, "wasted": false, "input": [9, -8, -7, 9, 6, 8, 2, -5, -6, -2, 3, -4, 8, -9], "output": [9, -8, -7, 9, 6, 8, 2, -5, -6, -2, 3, -4, 8, -9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4520245, "step": 60, "wasted": false, "input": [2, 10, 1, 2, 6, -5, 7, -9, 6, -8, -2, 10, -7, -2, -8], "output": [2, 10, 1, 2, 6, -5, 7, -9, 6, -8, -2, 10, -7, -2, -8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4520347, "step": 61, "wasted": false, "input": [9, -8, 4, -3], "output": [9, -8, 4, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4520466, "step": 62, "wasted": false, "input": [3, 2, -5, 0, 4, -6, 9, 5, -4, -7, 3, 9], "output": [3, 2, -5, 0, 4, -6, 9, 5, -4, -7, 3, 9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4520605, "step": 63, "wasted": false, "input": [-7, -1, -2, -3, 2, 7, -10, -4, 6, 4, 8, -10, -10], "output": [-7, -1, -2, -3, 2, 7, -10, -4, 6, 4, 8, -10, -10], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4520712, "step": 64, "wasted": false, "input": [-2, -4, -5, -1, -6, 7, -4], "output": [-2, -4, -5, -1, -6, 7, -4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452081, "step": 65, "wasted": false, "input": [-1, 8, -2, 4, -5, 7, 1, 5], "output": [-1, 8, -2, 4, -5, 7, 1, 5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452093, "step": 66, "wasted": false, "input": [-7, -4, 8, 2, -4, -1, -7, -10, -7, 8, -10, 7, -1], "output": [-7, -4, 8, 2, -4, -1, -7, -10, -7, 8, -10, 7, -1], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521027, "step": 67, "wasted": false, "input": [-8, 6, 1, 8], "output": [-8, 6, 1, 8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521127, "step": 68, "wasted": false, "input": [3, 6, 1, 6, 0, -10, -7, 4, 4], "output": [3, 6, 1, 6, 0, -10, -7, 4, 4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521239, "step": 69, "wasted": false, "input": [-1, 7, 2, 0, 8, 5, -7, 10, 2, 2, -4], "output": [-1, 7, 2, 0, 8, 5, -7, 10, 2, 2, -4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521315, "step": 70, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521403, "step": 71, "wasted": false, "input": [10, 9, 6, -4, 4, 9, 6, 3], "output": [10, 9, 6, -4, 4, 9, 6, 3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521506, "step": 72, "wasted": false, "input": [-5, 4, 9, 6, -4, 1, 6, -10, 2], "output": [-5, 4, 9, 6, -4, 1, 6, -10, 2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521627, "step": 73, "wasted": false, "input": [2, 0, 9, 8, -8, 5, -3, 10, 10, -1, 10, -10, 3], "output": [2, 0, 9, 8, -8, 5, -3, 10, 10, -1, 10, -10, 3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521735, "step": 74, "wasted": false, "input": [10, 2, -2, -5], "output": [10, 2, -2, -5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521813, "step": 75, "wasted": false, "input": [9, -10], "output": [9, -10], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452192, "step": 76, "wasted": false, "input": [-2, 3, 7, -1, -6, 4, -2, 5, -5, 4, 6], "output": [-2, 3, 7, -1, -6, 4, -2, 5, -5, 4, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4521997, "step": 77, "wasted": false, "input": [-2], "output": [-2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4522073, "step": 78, "wasted": false, "input": [8, 3, -8], "output": [8, 3, -8], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4522178, "step": 79, "wasted": false, "input": [-8, 4, -10, -5, 6, -5, -8, 2, 10, -2, 9], "output": [-8, 4, -10, -5, 6, -5, -8, 2, 10, -2, 9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.45223, "step": 80, "wasted": false, "input": [-4, 6, -4, -3, 0, -2, -8, -8, 6], "output": [-4, 6, -4, -3, 0, -2, -8, -8, 6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452241, "step": 81, "wasted": false, "input": [4, 6, 7, -9, -5, -1, 10, 7, -2, 1, 9], "output": [4, 6, 7, -9, -5, -1, 10, 7, -2, 1, 9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452251, "step": 82, "wasted": false, "input": [2, 7, 2, -5, 5, -2, 9], "output": [2, 7, 2, -5, 5, -2, 9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4522617, "step": 83, "wasted": false, "input": [-3, -2, 9, -3, -10, 9, 2, 0, 3, -3], "output": [-3, -2, 9, -3, -10, 9, 2, 0, 3, -3], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4522717, "step": 84, "wasted": false, "input": [-4, -8, 10, -5, 8, 4, 8, -6], "output": [-4, -8, 10, -5, 8, 4, 8, -6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4522822, "step": 85, "wasted": false, "input": [4, 6, -5, -6, -6, 4, 1, -1], "output": [4, 6, -5, -6, -6, 4, 1, -1], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4522939, "step": 86, "wasted": false, "input": [-3, -7, -4, -1, -8, -7, -3, 2, 0, 5, -7, -5], "output": [-3, -7, -4, -1, -8, -7, -3, 2, 0, 5, -7, -5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452303, "step": 87, "wasted": false, "input": [-9], "output": [-9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523091, "step": 88, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523175, "step": 89, "wasted": false, "input": [-9, 5, 6, 9, 4, 0], "output": [-9, 5, 6, 9, 4, 0], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523273, "step": 90, "wasted": false, "input": [-7, 9, -5, -7, -3, 2, -3, 5], "output": [-7, 9, -5, -7, -3, 2, -3, 5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523392, "step": 91, "wasted": false, "input": [2, -5, -3, -3, -1, 4, 7, 8, 2, -4, 4, -2, 0, 5], "output": [2, -5, -3, -3, -1, 4, 7, 8, 2, -4, 4, -2, 0, 5], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523485, "step": 92, "wasted": false, "input": [-4, -8, -9], "output": [-4, -8, -9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523554, "step": 93, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523618, "step": 94, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523728, "step": 95, "wasted": false, "input": [0, 2, 8, -1, -4, 2, -5, 10, -6, -10, -10, 2, -6, 7, -9], "output": [0, 2, 8, -1, -4, 2, -5, 10, -6, -10, -10, 2, -6, 7, -9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523854, "step": 96, "wasted": false, "input": [-2, -6, -8, 4, 10, -1, -10, -9, 7, -9, 6, -6], "output": [-2, -6, -8, 4, 10, -1, -10, -9, 7, -9, 6, -6], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4523938, "step": 97, "wasted": false, "input": [-2], "output": [-2], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4524014, "step": 98, "wasted": false, "input": [3, -8, -4], "output": [3, -8, -4], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4524078, "step": 99, "wasted": false, "input": [], "output": [], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.4524188, "step": 100, "wasted": false, "input": [10, -6, -2, -4, 4, 2, 0, 10, -2, -2, 10, 10, -3, -3, -9], "output": [10, -6, -2, -4, 4, 2, 0, 10, -2, -2, 10, 10, -3, -3, -9], "phi": 0, "generator": "qc"}
+{"ts": 1780142942.452434, "step": -1, "meta": true, "result": {"qtfb": "censored", "n_wasted": 0}}

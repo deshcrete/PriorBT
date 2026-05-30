@@ -1,0 +1,4 @@
+{"ts": 1780143297.5969832, "step": 0, "meta": true, "problem": "p1", "condition": "llm-full", "seed": 0, "budget": 100}
+{"ts": 1780143300.631607, "step": 1, "wasted": true, "reason": "llm_parse_failed", "input": null, "output": null, "phi": null, "generator": "llm-full", "attempts": [{"raw": "```json\n[0, 1, 2, 3, 4, 5, 6]\n```", "parse_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}, {"raw": "```json\n[0, 1, 2, 3, 4, 5, 6]\n```", "parse_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}]}
+{"ts": 1780143303.7530763, "step": 2, "wasted": false, "input": [0, 1, 2, 3, 4, 5, 6], "output": [6, 5, 4, 3, 2, 1, 0], "phi": 1, "generator": "llm-full", "attempts": [{"raw": "```json\n[0, 1, 2, 3, 4, 5, 6]\n```", "parse_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}, {"raw": "[0, 1, 2, 3, 4, 5, 6]", "parse_error": null}]}
+{"ts": 1780143303.7534833, "step": -1, "meta": true, "result": {"qtfb": 2, "n_wasted": 1}}
